@@ -22,7 +22,8 @@ for table,keys in [('employer_health_plans','filing_id'),('hospitals','ccn'),('h
 assert one('SELECT count(DISTINCT ccn) FROM hospital_rates')==7
 plans="benefit_arrangement IN ('mixed','trust_or_general_assets')"
 market={}
-for state in ('UT','AZ','CO','TX'):
+map_data=json.loads((ROOT/'map-data.json').read_text(encoding='utf-8'))
+for (state,) in con.execute('SELECT DISTINCT state FROM employer_health_plans WHERE state IS NOT NULL ORDER BY state').fetchall():
     summary=query(f'''SELECT count(*) AS filings,count(DISTINCT sponsor_ein) AS sponsors,
     count(*) FILTER(WHERE {plans}) AS flagged, count(DISTINCT sponsor_ein) FILTER(WHERE {plans}) AS flagged_sponsors,
     count(*) FILTER(WHERE benefit_arrangement='mixed') AS mixed, count(*) FILTER(WHERE benefit_arrangement='trust_or_general_assets') AS trust,
@@ -36,7 +37,6 @@ for state in ('UT','AZ','CO','TX'):
     GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 5''',[state])
     summary['ma']=query('''SELECT coalesce(nullif(trim(parent_organization),''),'Unknown parent') AS name, sum(enrollment)::BIGINT AS members
     FROM ma_enrollment_state WHERE state=? AND plan_category='MA' AND enrollment>0 GROUP BY 1 ORDER BY 2 DESC, 1''',[state])
-    assert sum(r['members'] for r in summary['ma'])>0
     market[state]=summary
 zips={}
 for z in ('84121','84129','84123','84119','84106'):
@@ -59,7 +59,7 @@ core={f['table']:f['rows'] for f in m['files'] if f['file']==f['table']+'.parque
 assert len(core)==144 and len(m['files'])==150 and sum(core.values())==1087255241
 registry={str(s['id']):s for s in json.loads((ROOT/'sources.json').read_text())['sources']}
 text=(ROOT/'index.template').read_text(encoding='utf-8')
-for token,name in {'CSS':'style.css','DASHBOARD':'dashboard.template','GUIDE':'data-guide.template'}.items():
+for token,name in {'CSS':'style.css','DASHBOARD':'dashboard.template','GUIDE':'data-guide.template','MAP':'employer-map.template','MAPCSS':'employer-map.css','MAPJS':'employer-map.js'}.items():
     text=text.replace(f'@@{token}@@',(ROOT/name).read_text(encoding='utf-8'))
 
 def cite(match):
@@ -67,12 +67,17 @@ def cite(match):
     assert n in registry, n
     return f'<a class="cite" href="#s{n}">[{n}]</a>'
 
-text=re.sub(r'\[(\d+)\]',cite,text)
-labels=['Openpipe Health','Dataset catalog','Table dictionary','Openpipe caveats','Bulk downloads','Pinned release manifest','CMS payer-side TiC in-network rate schema','CMS hospital price transparency','DOL Form 5500 datasets','DOL self-insured plans report','AHRQ MEPS Insurance Component','KFF 2026 employer benefits survey','AMA competition research','Utah data access and releases','Utah APCD scope','Utah self-funded opt-in rule']
+text=re.sub(r'<script\b[^>]*>.*?</script>|\[(\d+)\]',lambda m: cite(m) if m[1] is not None else m[0],text,flags=re.S)
+labels=['Openpipe Health','Dataset catalog','Table dictionary','Openpipe caveats','Bulk downloads','Pinned release manifest','CMS payer-side TiC in-network rate schema','CMS hospital price transparency','DOL Form 5500 datasets','DOL self-insured plans report','AHRQ MEPS Insurance Component','KFF 2026 employer benefits survey','AMA competition research','Utah data access and releases','Utah APCD scope','Utah self-funded opt-in rule','DOL Form 5500 datasets guide','Census ZCTA Gazetteer','Census cartographic boundaries']
 assert len(labels)==len(registry)
 text=text.replace('@@SOURCES@@','\n'.join(f'<li id="s{n}"><a href="{html.escape(s["url"],quote=True)}">{html.escape(labels[n-1])}</a></li>' for n,s in sorted((int(k),v) for k,v in registry.items())))
-assert text.count('@@DATA@@')==1 and text.count('@@')==2
-text=text.replace('@@DATA@@',json.dumps(dict(market=market,zips=zips,rates=rates),ensure_ascii=False,allow_nan=False).replace('<','\\u003c'))
+assert text.count('@@DATA@@')==text.count('@@MAPDATA@@')==1 and text.count('@@')==4
+
+def inline_json(value):
+    return json.dumps(value,ensure_ascii=False,allow_nan=False,separators=(',',':')).replace('<','\\u003c')
+
+text=text.replace('@@DATA@@',inline_json(dict(market=market,zips=zips,rates=rates,names=map_data['names'])))
+text=text.replace('@@MAPDATA@@',inline_json({k:v for k,v in map_data.items() if k!='inputs'}))
 output=ROOT/'dist'/'index.html'
 output.parent.mkdir(exist_ok=True)
 output.write_text(text,encoding='utf-8')

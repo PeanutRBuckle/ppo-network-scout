@@ -1,0 +1,18 @@
+<header><p class="eyebrow">2024 Form 5500 · Sponsor mailing geography</p><h1 id="map-title">Employer plan map</h1><p class="muted">Find publicly filed plans by location, broker, and reported funding indicators.</p></header>
+<div class="controls">
+<label>State or territory<select id="map-state"><option value="">All locations</option></select></label>
+<label>Sponsor city<select id="map-city"><option value="">All cities</option></select></label>
+<label>Broker name<input id="map-broker" type="search" list="map-broker-list" placeholder="Type a name" autocomplete="off"><datalist id="map-broker-list"></datalist></label>
+<label>Benefit arrangement<select id="map-type"><option value="flagged" selected>Possible self-funding</option><option value="all">All filings</option><option value="trust">Trust indicated (any)</option><option value="general">General assets indicated (any)</option></select></label>
+<label>Year-end plan assets<select id="map-assets"><option value="">Any size</option><option value="0">Not reported / unavailable</option><option value="1">Reported $0</option><option value="2">$1–&lt;$100k</option><option value="3">$100k–&lt;$1m</option><option value="4">$1m–&lt;$10m</option><option value="5">$10m–&lt;$100m</option><option value="6">$100m or more</option></select></label>
+<button id="map-reset" type="button">Reset</button>
+</div>
+<section class="panel" aria-labelledby="map-results-title"><h2 id="map-results-title">Matching filings</h2><p id="map-status" aria-live="polite"></p>
+<svg id="map-figure" viewBox="0 0 880 485" aria-hidden="true"></svg>
+<p id="map-note" class="muted"></p><small>Map: Census ZIP areas and state boundaries.[18][19] Broker search matches all reported labels containing the text.</small>
+<details class="sub"><summary>What “trust” and asset size mean</summary><p class="muted">Trust, insurance and general assets are reported benefit arrangements; a filing may bundle multiple benefits. Asset bands come from year-end total plan assets on Schedule H or I, not assets held in a particular trust, employer assets, or plan spend. Missing assets are not zero. This data does not identify the legal trust type (for example, a VEBA). Broker names are as reported, with basic case and spacing cleanup; one filing may list more than one broker.[3][9][17]</p><p id="map-coverage" class="muted"></p></details>
+<div id="map-list"></div>
+</section>
+<noscript><p>The employer map needs JavaScript to display the bundled public data.</p></noscript>
+<script id="map-data" type="application/json">@@MAPDATA@@</script>
+<script>@@MAPJS@@</script>
