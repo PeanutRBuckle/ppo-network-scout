@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://openpipe.health",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 2,
+      "url": "https://openpipe.health/docs/data/datasets",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 3,
+      "url": "https://openpipe.health/docs/data/tables",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 4,
+      "url": "https://openpipe.health/docs/data/caveats",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 5,
+      "url": "https://openpipe.health/docs/data/bulk-downloads",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 6,
+      "url": "https://data.openpipe.health/releases/16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088/manifest.json",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 7,
+      "url": "https://github.com/CMSgov/price-transparency-guide/blob/master/schemas/in-network-rates/README.md",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 8,
+      "url": "https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 9,
+      "url": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/public-disclosure/foia/form-5500-datasets",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 10,
+      "url": "https://beta.dol.gov/research-data/surveys-reports-publications/self-insured-health-benefit-plans-2026-based-filings-through-2023",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 11,
+      "url": "https://meps.ahrq.gov/mepsweb/survey_comp/Insurance.jsp",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 12,
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 13,
+      "url": "https://www.ama-assn.org/health-care-advocacy/access-care/competition-health-care-research",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 14,
+      "url": "https://healthcarestats.utah.gov/about-the-data/data-series",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 15,
+      "url": "https://healthcarestats.utah.gov/about-the-data/apcd",
+      "title": "",
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 16,
+      "url": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R590-262-7",
+      "title": "",
+      "accessed": "2026-12-22"
+    }
+  ]
+}

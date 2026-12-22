@@ -1,0 +1,31 @@
+<header><p class="eyebrow">Public-data prototype</p><h1>PPO network scout</h1><p class="muted">Find employer leads, see which hospitals draw local patients, and inspect posted rates. These are separate samples, not one linked market.</p></header>
+<div class="controls"><label>Employer / MA state<select id="state"><option>UT</option><option>AZ</option><option>CO</option><option>TX</option></select></label><label>Patient ZIP · Salt Lake area<select id="zip"><option>84121</option><option>84129</option><option>84123</option><option>84119</option><option>84106</option></select></label><label>Rate procedure · Rochester, NY<select id="code"><option value="73721">73721 · Joint MRI, no contrast</option><option value="70553">70553 · Brain MRI, with/without contrast</option><option value="45378">45378 · Diagnostic colonoscopy</option><option value="27447">27447 · Total knee replacement</option></select></label></div>
+<div class="pair"><section class="panel"><h2>Employer plan filings</h2><small>2024 Form 5500 · Sponsor mailing state [3][6]</small><div id="emp" aria-live="polite"></div><details class="sub"><summary>Most frequently listed broker names</summary><p class="muted">Distinct flagged filings per reported name; aliases may split a broker. Not exclusive relationships or broker market share.</p><div id="brokers"></div></details></section>
+<section class="panel"><h2>Hospital draw by patient ZIP</h2><small>2025 · Medicare FFS + Advantage · Published discharges [3][6]</small><div id="hospital" aria-live="polite"></div></section></div>
+<div class="pair"><section class="panel"><h2>Rochester posted rates</h2><small>April 2026 · Outpatient facility fee schedule, no modifiers [3][6]</small><div id="rates" aria-live="polite"></div><p class="sub muted">Commercial-labeled rows, excluding exchange and TRICARE labels. Not verified self-funded PPO contracts, all-in episode prices, or paid claims.</p></section>
+<section class="panel"><h2>Medicare Advantage payer share</h2><small>November 2026 · Parent companies · Published enrollment [3][4][6]</small><div id="ma" aria-live="polite"></div><p class="sub muted">Medicare Advantage only. Excludes stand-alone Part D and other private Medicare plan types; not commercial share. Suppressed plan-county cells are not in the denominator.</p></section></div>
+<noscript><p>This dashboard needs JavaScript to render its bundled public data. The tables and gaps page works without it.</p></noscript>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const n=x=>new Intl.NumberFormat('en-US').format(x);
+const pct=x=>new Intl.NumberFormat('en-US',{style:'percent',maximumFractionDigits:1}).format(x);
+const usd=x=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(x);
+const e=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function bars(rows){return '<ul class="barlist">'+rows.map(([label,value,share])=>`<li><span>${e(label)}</span><span class="number">${e(value)}</span><span class="track" aria-hidden="true"><span class="fill" style="width:${100*share}%"></span></span></li>`).join('')+'</ul>'}
+function table(headers,rows){return `<div class="tablewrap" tabindex="0" role="region" aria-label="Posted rate rows"><table><thead><tr>${headers.map((h,i)=>`<th scope="col" class="${i===headers.length-1?'num':''}">${e(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>'<tr>'+row.map((v,i)=>`<td class="${i===row.length-1?'num number':''}">${e(v)}</td>`).join('')+'</tr>').join('')}</tbody></table></div>`}
+function state(){const s=data.market[$('state').value];
+ $('emp').innerHTML=`<p class="metric">${n(s.flagged)} flagged filings</p><small>${n(s.flagged_sponsors)} distinct flagged sponsor EINs · ${n(s.filings)} filings in view</small>`+bars([['Mixed insurance + trust/general assets',n(s.mixed),s.mixed/s.filings],['Trust/general assets, no insurance flag',n(s.trust),s.trust/s.filings],['Insurance only reported',n(s.insured),s.insured/s.filings],...(s.unknown?[['Unknown',n(s.unknown),s.unknown/s.filings]]:[])])+`<p class="sub muted">A prospecting signal, not confirmed self-funded medical coverage or covered lives.</p>`;
+ $('brokers').innerHTML=s.advisers.length?bars(s.advisers.map(r=>[r.adviser,n(r.filings),r.filings/s.flagged])):'<p>No reported broker rows matched.</p>';
+ const total=s.ma.reduce((a,r)=>a+r.members,0), first=s.ma.slice(0,5), other=total-first.reduce((a,r)=>a+r.members,0);
+ $('ma').innerHTML=`<p class="metric">${n(total)} published enrollees</p>`+bars([...first,...(other?[{name:'All other parents',members:other}]:[])].map(r=>[r.name,`${pct(r.members/total)} · ${n(r.members)}`,r.members/total]));
+}
+function hospital(){const rows=data.zips[$('zip').value]; const total=rows.reduce((a,r)=>a+r.discharges,0);
+ $('hospital').innerHTML=`<p class="metric">${n(total)} published discharges</p>`+bars(rows.map(r=>[[r.name,r.city].filter(Boolean).join(' · ')+(/^[0-9]{2}[^0-9]/.test(r.ccn)?` · unit ${r.ccn}`:''),`${pct(r.discharges/total)} · ${n(r.discharges)}`,r.discharges/total]))+`<p class="sub muted">All published discharges from this ZIP, by CMS facility ID. Some hospitals have separately reported units. Pairs below 11 are absent. Not commercial patient flow.</p>`;
+}
+function rates(){const r=data.rates[$('code').value]; const lo=r.at(0).rate, hi=r.at(-1).rate;
+ $('rates').innerHTML=`<p class="metric">${usd(lo)}–${usd(hi)}</p><small>${n(r.length)} posted rows · ${new Set(r.map(x=>x.ccn)).size} hospitals in this slice</small>`+table(['Hospital','Payer / plan as reported','Rate'],r.map(x=>[x.name,`${x.payer} / ${x.plan}`,usd(x.rate)]));}
+for(const [id,f] of [['state',state],['zip',hospital],['code',rates]]){$(id).addEventListener('change',f);f()}
+</script>

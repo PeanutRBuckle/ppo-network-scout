@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PPO Network Scout | Public healthcare data</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<nav aria-label="On this page"><strong>Openpipe Health · test drive</strong><a href="#dashboard">Dashboard</a><a href="#data-guide">Tables &amp; gaps</a></nav>
+<main>
+<div id="dashboard">
+@@DASHBOARD@@
+</div>
+<section id="data-guide" aria-labelledby="guide-title">
+@@GUIDE@@
+</section>
+</main>
+<footer><a href="#dashboard">Back to dashboard</a> · 22 December 2026 Openpipe release [6] · Public data only.</footer>
+</body>
+</html>

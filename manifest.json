@@ -1,0 +1,2106 @@
+{
+  "schema_version": 1,
+  "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088",
+  "files": [
+    {
+      "table": "aco_participants",
+      "file": "aco_participants.parquet",
+      "rows": 15329,
+      "bytes": 256614,
+      "sha256": "3b8026952a711866b21205306750b8469d2a88632790946d0c209b187026fe39",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-01/453bc69c-61a4-4030-8d03-e33895fd1cfd/PY2026_Medicare_Shared_Savings_Program_Participants.csv",
+        "version": "PY2026 (2026-01)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "acos",
+      "file": "acos.parquet",
+      "rows": 544,
+      "bytes": 70415,
+      "sha256": "28f77723a5509f100eef71ea628320049993962156ca125ff5a3e2023239e3d9",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-04/358ddf60-c203-41ef-a0c6-a62a79f466ee/PY2026_Medicare_Shared_Savings_Program_Organizations.csv",
+        "version": "organizations PY2026 (2026-04), results PY2025 (2026-11-19)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "asc_procedures",
+      "file": "asc_procedures.parquet",
+      "rows": 4847,
+      "bytes": 35838,
+      "sha256": "6dcdafe2703aca67d7ed23b4f85d284cde12afab97f829549bfcd6d010c59036",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://www.cms.gov/files/zip/october-2026-asc-approved-hcpcs-code-payment-rates.zip",
+        "version": "October 2026 (file of 2026-10-09)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "asc_quality",
+      "file": "asc_quality.parquet",
+      "rows": 5784,
+      "bytes": 107102,
+      "sha256": "7906f50d9ba47bb2a20e22c5f1d73a65bd16eddf621cb8bfe2deee08202f5a69",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/c3d535fe5b6ca25a60a2f8108882bef7_1793153143/ASC_Facility_2.csv",
+        "version": "2025 quality reporting (modified 2026-10-27)",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "benefit_advisers",
+      "file": "benefit_advisers.parquet",
+      "rows": 91374,
+      "bytes": 3147531,
+      "sha256": "b1b9b7aca8052a261886e677c39bda5677c65eb45005832208da976a0b10467c",
+      "source_release": {
+        "publisher": "US Department of Labor",
+        "url": "https://askebsa.dol.gov/FOIA%20Files/2024/Latest/F_SCH_A_2024_Latest.zip",
+        "version": "2024 Schedules A and C",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "cdc_places_county",
+      "file": "cdc_places_county.parquet",
+      "rows": 3143,
+      "bytes": 145850,
+      "sha256": "de0969457856c9f812df3a316b4b31bf502453281167e365fa96cd80b89660b4",
+      "source_release": {
+        "publisher": "CDC",
+        "url": "https://data.cdc.gov/api/v3/views/i46a-9kgh/export.csv",
+        "version": "2025 release (GIS Friendly Format)",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "cdc_places_zcta",
+      "file": "cdc_places_zcta.parquet",
+      "rows": 32520,
+      "bytes": 1154476,
+      "sha256": "0d31997f2791089e283b4ab67f22f26e4de16231c7932cba14e5cbd02b0f3625",
+      "source_release": {
+        "publisher": "CDC",
+        "url": "https://data.cdc.gov/api/v3/views/kee5-23sr/export.csv",
+        "version": "2025 release (GIS Friendly Format)",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "census_acs_county",
+      "file": "census_acs_county.parquet",
+      "rows": 3222,
+      "bytes": 148928,
+      "sha256": "ca3b1adc6103c745d0d8b6502cac40be76a24db56a49b2ab34927c96a92e0855",
+      "source_release": {
+        "publisher": "US Census Bureau",
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
+        "version": "2020-2024 5-Year Summary File",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "census_acs_zcta",
+      "file": "census_acs_zcta.parquet",
+      "rows": 33772,
+      "bytes": 1138076,
+      "sha256": "d076c9b1e4741f7560ff282067360a98c27d4ab5a2a5b9d28922d7aafaf4e46c",
+      "source_release": {
+        "publisher": "US Census Bureau",
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
+        "version": "2020-2024 5-Year Summary File",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "certificate_applications",
+      "file": "certificate_applications.parquet",
+      "rows": 161,
+      "bytes": 10742,
+      "sha256": "01c1e7bb2323d0d937140e50ab981c3d05d1e7a280c3ca212bc65e0b8ef31390",
+      "source_release": {
+        "publisher": "NC DHHS",
+        "url": "https://info.ncdhhs.gov/dhsr/coneed/applicationlogs.html",
+        "version": "2026 application logs through December reviews",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "clinical_labs",
+      "file": "clinical_labs.parquet",
+      "rows": 299345,
+      "bytes": 11939515,
+      "sha256": "7abef606fe6a774f01e693189283587bf9a3787c017df9d584a608ea8f3e1a83",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/fb46beda-9e19-4141-882e-7da5fd35b6da/Clia_Data.Q3_2026.csv",
+        "version": "Q3 2026",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "clinician_facilities",
+      "file": "clinician_facilities.parquet",
+      "rows": 2303262,
+      "bytes": 7239567,
+      "sha256": "8af2b4a48faa73ecf4b9908369b47f37a60ea010c53b88a2a9fb8521d048030e",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/b7c4080ae144663e43353a9c35cd3f53_1796422520/Facility_Affiliation.csv",
+        "version": "release 2026-11-12 (file modified 2026-10-30) | CMS refresh: facility_affiliation 2026-12-04 https://data.cms.gov/provider-data/sites/default/files/resources/b7c4080ae144663e43353a9c35cd3f53_1796422520/Facility_Affiliation.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "clinician_locations",
+      "file": "clinician_locations.parquet",
+      "rows": 3646053,
+      "bytes": 82418038,
+      "sha256": "58253c395bd36eb996b03060eac8b4ba6db7522834e68b10a7fcd35528d0822d",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+        "version": "release 2026-11-12 (modified 2026-10-30) | CMS refresh: dac_ndf 2026-12-04 https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "clinician_utilization",
+      "file": "clinician_utilization.parquet",
+      "rows": 634173,
+      "bytes": 2896974,
+      "sha256": "3ca4273403e04176a921a04164b53465e7692fb09d4ff0abc17f113d4d145a58",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/72eedb23fcbe1ef3666f89db01b85e1d_1790972134/Utilization.csv",
+        "version": "modified 2026-10-02",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "covered_entities",
+      "file": "covered_entities.parquet",
+      "rows": 65434,
+      "bytes": 1350478,
+      "sha256": "8b5370d57b4e4e14b027888f5fae8af8b32fed7f532e63aeec644f7c7b2583ca",
+      "source_release": {
+        "publisher": "HRSA",
+        "url": "https://340bopais.hrsa.gov/Reports",
+        "version": "340B OPAIS daily public export",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "covered_entity_npis",
+      "file": "covered_entity_npis.parquet",
+      "rows": 189627,
+      "bytes": 731972,
+      "sha256": "c09cbf64cc44b121cd922a73bdb283714a82986512c9f1d62983d53522e78b58",
+      "source_release": {
+        "publisher": "HRSA",
+        "url": "https://340bopais.hrsa.gov/Reports",
+        "version": "340B OPAIS daily public export",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "dialysis_facilities",
+      "file": "dialysis_facilities.parquet",
+      "rows": 7449,
+      "bytes": 138486,
+      "sha256": "1e79b3169e22adea7bf39f170f91e1fafb1f59144d76cff0c7922cd97a216d39",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/610e4ab03db86f9cfac93530c3ba5a7c_1792706819/DFC_FACILITY_2.csv",
+        "version": "Oct 2026 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "dme_hcpcs",
+      "file": "dme_hcpcs.parquet",
+      "rows": 1252,
+      "bytes": 20134,
+      "sha256": "bf453ca49c839ddc82a383a372056bed80b675a6fdb40c2a9fc513f81b10b53a",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://www.cms.gov/files/zip/october-2024-alpha-numeric-hcpcs-file.zip",
+        "version": "October 2024 ANWEB v2",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "dme_referrer_services",
+      "file": "dme_referrer_services.parquet",
+      "rows": 1347255,
+      "bytes": 28869273,
+      "sha256": "74937f3c5dbf72f62ef00b56d5438a51d88be5749202ae0bb34ae67270a6e354",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-07/1ae6eac7-c8a5-4f1c-a82e-617f4bb65a5f/mup_dme_ry26_p05_v10_dy24_rfrhpr.csv",
+        "version": "RY26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "dme_referrers",
+      "file": "dme_referrers.parquet",
+      "rows": 381228,
+      "bytes": 19595306,
+      "sha256": "8a089e1383012afc092e10256cdbcba580e14fd6f6487163e6c10eb051bb74da",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-07/7e06e29c-c987-4d28-b0ab-5534b20d9490/mup_dme_ry26_p05_v10_dy24_rfrr.csv",
+        "version": "RY26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "dme_supplier_locations",
+      "file": "dme_supplier_locations.parquet",
+      "rows": 56628,
+      "bytes": 3121928,
+      "sha256": "221e73844575597a3c03aaeb342bc34cb3dba7dca84e81b30faac573821ed135",
+      "source_release": {
+        "publisher": "CMS; NPI link by Openpipe Health",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/3b76abb9b6f610373563b5ef08bb0d81_1797725729/Medical-Equipment-Suppliers.csv",
+        "version": "modified 2026-12-06 | CMS refresh: dme_supplier_locations 2026-12-20 https://data.cms.gov/provider-data/sites/default/files/resources/3b76abb9b6f610373563b5ef08bb0d81_1797725729/Medical-Equipment-Suppliers.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "dme_supplier_services",
+      "file": "dme_supplier_services.parquet",
+      "rows": 440670,
+      "bytes": 9762455,
+      "sha256": "67101bf480f9bc2c77896ff628a20699150aa155562dd3bf09f4280aa37beec3",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-07/9213e585-a53b-4728-bd47-5713c80ab2ba/mup_dme_ry26_p05_v10_dy24_suphpr.csv",
+        "version": "RY26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "dme_suppliers",
+      "file": "dme_suppliers.parquet",
+      "rows": 60060,
+      "bytes": 3260926,
+      "sha256": "16082a7eaaa07cf1aeac51bf64277e1e7d76d02e6388c1309d263855fbefed7e",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-07/037d1a55-7ae6-4500-9a6c-f86603705cdd/mup_dme_ry26_p05_v10_dy24_supr.csv",
+        "version": "RY26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "drug_spending",
+      "file": "drug_spending.parquet",
+      "rows": 142925,
+      "bytes": 5327837,
+      "sha256": "12c7eabab52c9a404e59c7eb1c070709bd6ea7bb8be6fa7cc1b734b78034913e",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-06/98218f98-166c-4723-8438-c344a4ef96a6/DSD_PTD_RY26_P04_V10_DY24_BGM.csv",
+        "version": "RY26 (Part D P04 V10, Part B P06 V10, Medicaid P06 V20)",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "employer_health_plans",
+      "file": "employer_health_plans.parquet",
+      "rows": 66245,
+      "bytes": 3561358,
+      "sha256": "9bed76915c760519bc8d46476bef024d5980358b1eee798aa1d244537ff903c0",
+      "source_release": {
+        "publisher": "US Department of Labor",
+        "url": "https://askebsa.dol.gov/FOIA%20Files/2024/Latest/F_5500_2024_Latest.zip",
+        "version": "2024 latest filings, code 4A",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "exclusions",
+      "file": "exclusions.parquet",
+      "rows": 84316,
+      "bytes": 2224678,
+      "sha256": "41f248b9776c18ebae374a71f4a219c14bb4d5a257aa47581ba0827b24ebbd5c",
+      "source_release": {
+        "publisher": "HHS Office of Inspector General",
+        "url": "https://oig.hhs.gov/exclusions/downloadables/UPDATED.csv",
+        "version": "November 2026 update, downloaded 2026-12-06 | CMS refresh: risk_leie retrieved 2026-12-21T22:26:30.321Z https://oig.hhs.gov/exclusions/downloadables/UPDATED.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "facilities",
+      "file": "facilities.parquet",
+      "rows": 94828,
+      "bytes": 4953766,
+      "sha256": "ca06b529d69573f40c261ed36d2b6a0b26f86b245462eb89c78bc8c5d1641d8f",
+      "source_release": {
+        "publisher": "CMS / HRSA",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/d7e32873-6bf0-4719-9048-376972900d5c/POS_iQIES.DATA.Q3_2026.csv",
+        "version": "POS iQIES Q3 2026; Care Compare Sep-Nov 2026; PECOS 2026-09-29 and 2026-11-12; PAC utilization RY26 (2024); HRSA sites 2026-12-04 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "facility_addresses",
+      "file": "facility_addresses.parquet",
+      "rows": 35413,
+      "bytes": 606347,
+      "sha256": "e2e875d96b62c9a0edb85ba65b7ddb187147748dca891f240e48ea5b95dcd9be",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments",
+        "version": "PECOS 2026-09-29 and 2026-11-12",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "facility_enrollments",
+      "file": "facility_enrollments.parquet",
+      "rows": 57525,
+      "bytes": 2549655,
+      "sha256": "77849097c0665ce6f03f1c0da347907ac042ae2cabe80808d4208fe05f9c2008",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments",
+        "version": "PECOS 2026-09-29 and 2026-11-12",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "facility_npi_links",
+      "file": "facility_npi_links.parquet",
+      "rows": 66901,
+      "bytes": 760819,
+      "sha256": "5385a5b974ec301e5f2f513fb94285db6652e853faf3a2fe586f96bb12f097b5",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments",
+        "version": "PECOS 2026-09-29 and 2026-11-12, Care Compare 2026 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "facility_owners",
+      "file": "facility_owners.parquet",
+      "rows": 687485,
+      "bytes": 7861346,
+      "sha256": "40e5d36e5de3d1afec6af4b96f13d4910e5bd3a00b5942a0c35522db882c008d",
+      "source_release": {
+        "publisher": "CMS / Florida AHCA",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/474b2361-b502-4ef9-8817-fff94d642bb3/SNF_All_Owners_2026.11.12.csv",
+        "version": "SNF owners 2026-11-12; HHA, hospice, FQHC, RHC owners 2026-09-29; nursing home ownership Nov 2026, Florida ASC profiles",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "fda_device_510k",
+      "file": "fda_device_510k.parquet",
+      "rows": 176902,
+      "bytes": 5928073,
+      "sha256": "cb240491f4931575e99d392b1280dc548b2e460a9cf0bd8df1562424bacf2592",
+      "source_release": {
+        "publisher": "FDA (openFDA)",
+        "url": "https://download.open.fda.gov/device/510k/device-510k-0001-of-0001.json.zip",
+        "version": "openFDA export 2026-12-07",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "fda_device_recalls",
+      "file": "fda_device_recalls.parquet",
+      "rows": 59927,
+      "bytes": 7666098,
+      "sha256": "a2c5000d77d4c51040cff03e223db841d914f1b5b2b306f00b7e3f139ef1d727",
+      "source_release": {
+        "publisher": "FDA (openFDA)",
+        "url": "https://download.open.fda.gov/device/recall/device-recall-0001-of-0001.json.zip",
+        "version": "openFDA export 2026-12-07 (device/recall joined with device/enforcement)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "fda_device_registrations",
+      "file": "fda_device_registrations.parquet",
+      "rows": 339276,
+      "bytes": 10538349,
+      "sha256": "505dbace5ec056604dcd906c6b091bab676de23812e80117f49eb2609ab0483a",
+      "source_release": {
+        "publisher": "FDA (openFDA)",
+        "url": "https://download.open.fda.gov/device/registrationlisting/device-registrationlisting-0001-of-0002.json.zip",
+        "version": "openFDA export 2026-12-16",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "fda_drug_shortages",
+      "file": "fda_drug_shortages.parquet",
+      "rows": 1597,
+      "bytes": 62723,
+      "sha256": "15548f48506224104cccd9119af0bc47c0da43839037eb551d9e72504fa46817",
+      "source_release": {
+        "publisher": "FDA (openFDA)",
+        "url": "https://download.open.fda.gov/drug/shortages/drug-shortages-0001-of-0001.json.zip",
+        "version": "openFDA export 2026-12-07",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "group_changes",
+      "file": "group_changes.parquet",
+      "rows": 206598,
+      "bytes": 2492879,
+      "sha256": "536968531ab66ac87e85f151ea14b108e44a36f71979237e71649dd90e84f521",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-characteristics/medicare-provider-supplier-enrollment/revalidation-reassignment-list",
+        "version": "October–December 2026",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "group_members",
+      "file": "group_members.parquet",
+      "rows": 3764899,
+      "bytes": 19743735,
+      "sha256": "0e2e6de7b561ffbed21e94b74a70736ce3fa8868e02e3c49801abfaf92ae229e",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/d28a1c32-6cdf-4f32-bbee-94836e5db5e0/revalidation_group_reassignment_pa_xref.csv",
+        "version": "December 2026 reference period (posted in November)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "groups",
+      "file": "groups.parquet",
+      "rows": 219703,
+      "bytes": 3760999,
+      "sha256": "c92f5dcbd42a187c66b971013afefcf8a724e32e83f68de855b20fa5acc2eac2",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/d28a1c32-6cdf-4f32-bbee-94836e5db5e0/revalidation_group_reassignment_pa_xref.csv",
+        "version": "December 2026 reference period (posted in November)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "h1b_lca",
+      "file": "h1b_lca.parquet",
+      "rows": 21860,
+      "bytes": 791591,
+      "sha256": "2de89456cb929028e76379397d00dff3d14e25454e575554ada02cb4f6d4ca59",
+      "source_release": {
+        "publisher": "US Department of Labor, Office of Foreign Labor Certification",
+        "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+        "version": "FY2026 Q1 to Q4 (decisions 2025-10-01 to 2026-09-30)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hcpcs_rvus",
+      "file": "hcpcs_rvus.parquet",
+      "rows": 16503,
+      "bytes": 166850,
+      "sha256": "1d2d809b7b7eacb1d6aa64d49a8da363db74eb0e85ba83ba6962e886a9000ef1",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://www.cms.gov/files/zip/rvu24d.zip",
+        "version": "RVU24D, October 2024 release (released 2024-08-09)",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hcpcs",
+      "file": "hcpcs.parquet",
+      "rows": 6471,
+      "bytes": 165257,
+      "sha256": "ffdf0e616b6e5445d101a213df67535e1f9cc67cbecc5821a10a61b383e9cafa",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/b5ebab5a-f490-418a-9bce-4b9f31419356/PHY_R26_P05_V10_D24_Prov_Svc.csv",
+        "version": "R26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "health_center_sites",
+      "file": "health_center_sites.parquet",
+      "rows": 18469,
+      "bytes": 293519,
+      "sha256": "b5255d1f0696896bd95875781ab525f45e3875a2506de469761ab22acae22b7a",
+      "source_release": {
+        "publisher": "HRSA",
+        "url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+        "version": "2026-12-04 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hha_financials",
+      "file": "hha_financials.parquet",
+      "rows": 51620,
+      "bytes": 2386897,
+      "sha256": "eb00d513de883e40577a259d712a1251576dd0c6cffee396d27d4021b589f6ff",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-09/8ee21209-1a1f-4564-abfb-b83d2fef37a8/CostReport_HHA_2024.csv",
+        "version": "FY2020 to FY2024 files, modified 2026-09-30 and 2026-10-05",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hipaa_breaches",
+      "file": "hipaa_breaches.parquet",
+      "rows": 8203,
+      "bytes": 904145,
+      "sha256": "3e44be3c7a8d9c94e949d8784860950b708f4fbde829f39fb48b90d0ada18d5e",
+      "source_release": {
+        "publisher": "HHS Office for Civil Rights",
+        "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "version": "portal export, downloaded 2026-12-06 | retrieved 2026-12-22T03:00:29.568Z",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "home_health_agencies",
+      "file": "home_health_agencies.parquet",
+      "rows": 12201,
+      "bytes": 195829,
+      "sha256": "4c7ee41b69f70066cc36e3547a266ffa7d9d580b3c1c56e2eade94c477148840",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/92900270a41131976715718c15738673_1791237945/HH_Provider_Oct2026.csv",
+        "version": "Oct 2026 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospices",
+      "file": "hospices.parquet",
+      "rows": 6229,
+      "bytes": 119324,
+      "sha256": "17a51c923b6c2a71a48d14ce1f00a9f51b7b1fa11e00484e59d046f545489204",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/ed14438b37ea4c056fef1807c5f1bf35_1793909114/Hospice_Provider_Nov2026.csv",
+        "version": "Nov 2026 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_990_bonds",
+      "file": "hospital_990_bonds.parquet",
+      "rows": 2059,
+      "bytes": 76619,
+      "sha256": "97677264da39b2efec6a124ba8381fe1c59b102e3e9f3f5362a31d8b6c79a267",
+      "source_release": {
+        "publisher": "Internal Revenue Service (e-file returns)",
+        "url": "https://www.irs.gov/charities-non-profits/form-990-series-downloads",
+        "version": "latest Schedule K filing of each Schedule H organisation",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_990_facilities",
+      "file": "hospital_990_facilities.parquet",
+      "rows": 4152,
+      "bytes": 224178,
+      "sha256": "d84f5a3c6d0eaf138682cc27753586370611cb7ea69823e79048b320aeaa84df",
+      "source_release": {
+        "publisher": "Internal Revenue Service (e-file returns)",
+        "url": "https://www.irs.gov/charities-non-profits/form-990-series-downloads",
+        "version": "latest Schedule H filing of each organisation",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_990_filings",
+      "file": "hospital_990_filings.parquet",
+      "rows": 17340,
+      "bytes": 119879,
+      "sha256": "f06a6a8bbfabe759ae2e3b376c0d8631b77cae2a046b8ef9a0ab5154a8f4718e",
+      "source_release": {
+        "publisher": "Internal Revenue Service (e-file returns)",
+        "url": "https://www.irs.gov/charities-non-profits/form-990-series-downloads",
+        "version": "TEOS e-file batches through 2026_TEOS_XML_10A",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_990_people",
+      "file": "hospital_990_people.parquet",
+      "rows": 469978,
+      "bytes": 7959455,
+      "sha256": "84ff1e3df758d04c2152be53186958ba4b5062d7e04e2b926ea39f06a9ae637d",
+      "source_release": {
+        "publisher": "Internal Revenue Service (e-file returns)",
+        "url": "https://www.irs.gov/charities-non-profits/form-990-series-downloads",
+        "version": "TEOS e-file batches through 2026_TEOS_XML_10A (tax years 2016 to 2025)",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_990",
+      "file": "hospital_990.parquet",
+      "rows": 17340,
+      "bytes": 1609833,
+      "sha256": "21f73c4b493171594423eb35296227f736c5e8cd91b598cf1822f84ac0ef0c7a",
+      "source_release": {
+        "publisher": "Internal Revenue Service (e-file returns)",
+        "url": "https://www.irs.gov/charities-non-profits/form-990-series-downloads",
+        "version": "TEOS e-file batches through 2026_TEOS_XML_10A (990 and 990-EZ, tax years 2016 to 2025)",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_adjustments",
+      "file": "hospital_adjustments.parquet",
+      "rows": 7994,
+      "bytes": 83414,
+      "sha256": "fd7a370ab24cf85982eb839a7a54c74e6b4282ff8b4a8ac850247e9cdd3b51c7",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/74be67fd6833391f578abb5605d03ce6_1770163605/FY_2026_HAC_Reduction_Program_Hospital.csv",
+        "version": "HAC FY2026, VBP scores FY2026 (Care Compare release 2026-11-12), VBP factors FY2026 and FY2027 (Table 16B)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_apcs",
+      "file": "hospital_apcs.parquet",
+      "rows": 63518,
+      "bytes": 1481271,
+      "sha256": "d21d79d3870a53c3a7c6765435b7cb5961d5b2091bd9fc404796f78c935f1f0b",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-06/794975f5-e335-4cbf-8e87-982c834a9639/MUP_OUT_RY26_P04_V10_DY24_Prov_Svc.csv",
+        "version": "RY26 P04 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_drgs",
+      "file": "hospital_drgs.parquet",
+      "rows": 145879,
+      "bytes": 2488659,
+      "sha256": "1913567d11d5e2c2fddfc77a6d16674cf879b0171b2091a772288c1e8b77f3fd",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-04/828defb5-c9e6-4442-8c1b-f27bc0799daf/MUP_INP_RY26_P03_V10_DY24_PrvSvc.CSV",
+        "version": "RY26 P03 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_ehr_products",
+      "file": "hospital_ehr_products.parquet",
+      "rows": 55579,
+      "bytes": 168636,
+      "sha256": "0d7095fa5c89bea3e4a7fbf981631f3beedb78cc92e5d80e8ecae38ef49ead08",
+      "source_release": {
+        "publisher": "ASTP/ONC (from CMS Promoting Interoperability + CHPL)",
+        "url": "https://healthit.gov/wp-content/uploads/data/datasets/hospital-promoting-interoperability-chpl-linkage.csv",
+        "version": "updated January 2026, program years 2023-2024",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_ehr",
+      "file": "hospital_ehr.parquet",
+      "rows": 4224,
+      "bytes": 48210,
+      "sha256": "7dfcba62e4437f3a4bd846a378a0a6f3a7acef9e7d6c76527eea679bafb5deec",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from ASTP/ONC and CMS)",
+        "url": "https://healthit.gov/wp-content/uploads/data/datasets/hospital-promoting-interoperability-chpl-linkage.csv",
+        "version": "updated January 2026, program years 2023-2024",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_financials",
+      "file": "hospital_financials.parquet",
+      "rows": 30050,
+      "bytes": 4373676,
+      "sha256": "70d3faae7ef3d6e93aadde6b687655ca699aedd525c4af8b78afa4b24b018008",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/46b1f5a0-a9dd-4431-beee-2ee7194b4135/CostReport_2024_Final.csv",
+        "version": "FY2020 to FY2024 final files, modified 2026-09-30 and 2026-10-05",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_ipps",
+      "file": "hospital_ipps.parquet",
+      "rows": 3075,
+      "bytes": 237756,
+      "sha256": "d0fb6884c091993364fc726278a044dcb910aa7df2fb69de8b53afa62168dc5d",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://www.cms.gov/files/zip/fy2027-ipps-fr-impact-file.zip",
+        "version": "FY 2027 final rule, correction notice of September 2026",
+        "data_year": 2027
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_measures",
+      "file": "hospital_measures.parquet",
+      "rows": 304772,
+      "bytes": 1063754,
+      "sha256": "757c1ed85fe07e152961978cfd442f9f728a1c8f2e6962c99b7611011f7a38de",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/topics/hospitals",
+        "version": "Care Compare release 2026-11-12 (files modified 2026-10-19 to 2026-10-29) | CMS refresh: care_complications 2026-11-20 https://data.cms.gov/provider-data/sites/default/files/resources/6af7c44d77436e5a1caac3ce39a83fe9_1795241115/Complications_and_Deaths-Hospital.csv",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_owners",
+      "file": "hospital_owners.parquet",
+      "rows": 145582,
+      "bytes": 1321805,
+      "sha256": "da3a72c64ee0496d601dc7ccfe79bdf94c96677ec5783ef15b372a48b8ad1aee",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/937b8468-6c43-423e-bdd0-853e3e969020/Hospital_Owners_2026.11.12.csv",
+        "version": "2026-11-12",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_quality",
+      "file": "hospital_quality.parquet",
+      "rows": 5435,
+      "bytes": 112132,
+      "sha256": "de241154670ae5233374e968e586b42cf3bd3e7734db52708f871d44bb0e0c97",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv",
+        "version": "Care Compare release 2026-11-12 (files modified 2026-10-19 to 2026-10-29) | CMS refresh: care_complications 2026-11-20 https://data.cms.gov/provider-data/sites/default/files/resources/6af7c44d77436e5a1caac3ce39a83fe9_1795241115/Complications_and_Deaths-Hospital.csv",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_rates",
+      "file": "hospital_rates.parquet",
+      "rows": 573017,
+      "bytes": 13153866,
+      "sha256": "cb16534306b8f440f64bdfe5d1ba6a9679d5b695036b5f8b2693b2a4a2f02467",
+      "source_release": {
+        "publisher": "Rochester Regional Health",
+        "url": "https://www.rochesterregional.org/cms-hpt.txt",
+        "version": "2026-04-01, template 3.0.0",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_readmissions",
+      "file": "hospital_readmissions.parquet",
+      "rows": 18378,
+      "bytes": 300746,
+      "sha256": "856ba7a25920825920f65dc2bb7c3d62a49da2985000c6bcd13c922713eed11c",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/a171bc36c488d3e0dc33ec63abb469a6_1770163617/FY_2026_Hospital_Readmissions_Reduction_Program_Hospital.csv",
+        "version": "fiscal year 2026 (discharges 2021-07-01 to 2024-06-30); Care Compare file modified 2026-01-26, supplemental file of 2025-09-16",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_service_area",
+      "file": "hospital_service_area.parquet",
+      "rows": 151222,
+      "bytes": 1963767,
+      "sha256": "59210c4e26686e681a68a2a56d7c30edbeddb81f77c24f5d1c2bcb1a1b355c45",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-06/5c0137be-b61d-4493-af6b-63a79b4a314c/Hospital_Service_Area_2025.csv",
+        "version": "calendar year 2025, file of 2026-06",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospital_systems",
+      "file": "hospital_systems.parquet",
+      "rows": 3950,
+      "bytes": 58115,
+      "sha256": "215a16edd958b4d378f74d5883bbb76975d06b97d5ede14130c50768fda5dd90",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://downloads.cms.gov/FILES/HCRIS/HOSP10FY2024.ZIP",
+        "version": "HCRIS HOSP10 FY2024, file of 2026-10-02",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hospitals",
+      "file": "hospitals.parquet",
+      "rows": 9316,
+      "bytes": 566845,
+      "sha256": "35ab5cbd37d7a58c06e4143d1702f0b92869d20a657f9dbe5d370ee82b117119",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/68a679e0-ec3c-4c6f-98cf-566084547755/Hospital_Enrollments_2026.11.12.csv",
+        "version": "enrollments 2026-11-12, cost report FY2024 final, owners 2026-11-12",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hrsa_hpsa",
+      "file": "hrsa_hpsa.parquet",
+      "rows": 48140,
+      "bytes": 1359578,
+      "sha256": "e129fa2a24f0fb5da722d17d13405f6a49a662beaa9debfed215a3e8e16904e1",
+      "source_release": {
+        "publisher": "HRSA",
+        "url": "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_PC.csv",
+        "version": "HRSA daily county designations | retrieved 2026-12-21T22:26:30.321Z",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "hrsa_mua",
+      "file": "hrsa_mua.parquet",
+      "rows": 5120,
+      "bytes": 130957,
+      "sha256": "159e0ed0765c107e1c8655164e376323a86a1d7f9b867aa78ff601fe043adfa3",
+      "source_release": {
+        "publisher": "HRSA",
+        "url": "https://data.hrsa.gov/DataDownload/DD_Files/MUA_DET.csv",
+        "version": "HRSA Data Warehouse daily download, 2026-12-08",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "irf_measures",
+      "file": "irf_measures.parquet",
+      "rows": 69730,
+      "bytes": 194808,
+      "sha256": "531f97115381f20e792acfc521a8c76f240192321434a6513a4fcc9818938dd0",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/9dddeeedd71155436ba7b94be6400014_1796076319/Inpatient_Rehabilitation_Facility-Provider_Data_Dec2026.csv",
+        "version": "Sep 2026 release (modified 2026-09-11) | CMS refresh: fac_irf_provider_data 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9dddeeedd71155436ba7b94be6400014_1796076319/Inpatient_Rehabilitation_Facility-Provider_Data_Dec2026.csv",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "ltch_measures",
+      "file": "ltch_measures.parquet",
+      "rows": 20449,
+      "bytes": 60225,
+      "sha256": "7860b42e6f88a40115a313e39429f48f2a68938dcec9ba2871f25101ecbeaa9c",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/66ff9a21c3865eb52b08ea5815f29f39_1796076323/Long-Term_Care_Hospital-Provider_Data_Dec2026.csv",
+        "version": "Sep 2026 release (modified 2026-09-11) | CMS refresh: fac_ltch_provider_data 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/66ff9a21c3865eb52b08ea5815f29f39_1796076323/Long-Term_Care_Hospital-Provider_Data_Dec2026.csv",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "ma_enrollment_county",
+      "file": "ma_enrollment_county.parquet",
+      "rows": 3387584,
+      "bytes": 7561306,
+      "sha256": "f53247b915a2a1e4e57b7146d32204f38c0310d7b1bc989c6d2a9ac4d7f87505",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://www.cms.gov/files/zip/monthly-enrollment-cpsc-november-2026.zip",
+        "version": "November 2026",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "ma_enrollment_state",
+      "file": "ma_enrollment_state.parquet",
+      "rows": 6927,
+      "bytes": 50561,
+      "sha256": "79cd1403d2927c16395d3294e2ecd641c7a3c9c9cfdfba544598c5840f409c7a",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://www.cms.gov/files/zip/monthly-enrollment-cpsc-november-2026.zip",
+        "version": "November 2026",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "ma_plans",
+      "file": "ma_plans.parquet",
+      "rows": 7582,
+      "bytes": 163075,
+      "sha256": "ed37bd6557c5a932971ee107b387bf79dc20424b5e0e1a8159952d011d6a45f9",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://www.cms.gov/files/zip/monthly-enrollment-cpsc-november-2026.zip",
+        "version": "November 2026",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "marketplace_network_members",
+      "file": "marketplace_network_members.parquet",
+      "rows": 42674018,
+      "bytes": 113983947,
+      "sha256": "ddb7ee85fb078d401596b326c9701c7d3277a809be85f0dbeac246ae0d056622",
+      "source_release": {
+        "publisher": "Marketplace issuers via CMS and NPPES",
+        "url": "https://www.cms.gov/marketplace/resources/data/public-use-files",
+        "version": "Plan years 2025–2027",
+        "data_year": 2027
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "marketplace_networks",
+      "file": "marketplace_networks.parquet",
+      "rows": 1488,
+      "bytes": 26549,
+      "sha256": "32bc844b1d4396c9d718d0fce357d63a001159e67cbf9dad1d7b55f1f9b35260",
+      "source_release": {
+        "publisher": "Marketplace issuers via CMS and NPPES",
+        "url": "https://www.cms.gov/marketplace/resources/data/public-use-files",
+        "version": "Plan years 2025–2027",
+        "data_year": 2027
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "marketplace_plans",
+      "file": "marketplace_plans.parquet",
+      "rows": 14324,
+      "bytes": 165022,
+      "sha256": "aeacda3bd38913826c3bb3343b54e52ebd07dc4712d6942a0a25c516170e02f5",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://www.cms.gov/marketplace/resources/data/public-use-files",
+        "version": "2025–2027 Exchange public use files",
+        "data_year": 2027
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "marketplace_providers",
+      "file": "marketplace_providers_counts.parquet",
+      "rows": 15326,
+      "bytes": 61038,
+      "sha256": "8e7aed4e6fd08a7b87229dd915e9d93fc31c9a05f349e667c0b173b2c724bb1d",
+      "source_release": {
+        "publisher": "Marketplace issuers via CMS",
+        "url": "https://www.cms.gov/marketplace/resources/data/public-use-files",
+        "version": "Plan years 2025–2027",
+        "data_year": 2027
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "marketplace_providers",
+      "file": "marketplace_providers_totals.parquet",
+      "rows": 12,
+      "bytes": 928,
+      "sha256": "6898d9bd49484a68a633167137b5fd7206342df9c050b822dcd086b2ef4f3d3e",
+      "source_release": {
+        "publisher": "Marketplace issuers via CMS",
+        "url": "https://www.cms.gov/marketplace/resources/data/public-use-files",
+        "version": "Plan years 2025–2027",
+        "data_year": 2027
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "marketplace_providers",
+      "file": "marketplace_providers.parquet",
+      "rows": 818670748,
+      "bytes": 304115306,
+      "sha256": "7f57ff6c4749e26ed843c477f98701bb91ee2391399322353bf7e2708b4fd79d",
+      "source_release": {
+        "publisher": "Marketplace issuers via CMS",
+        "url": "https://www.cms.gov/marketplace/resources/data/public-use-files",
+        "version": "Plan years 2025–2027",
+        "data_year": 2027
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicaid_drug_claims",
+      "file": "medicaid_drug_claims.parquet",
+      "rows": 4662567,
+      "bytes": 124785482,
+      "sha256": "d16b09443225a6cb07be57f9bb2b7f0f63d6715712ec19d5af240637a82da3b4",
+      "source_release": {
+        "publisher": "HHS",
+        "url": "https://opendata.hhs.gov/datasets/medicaid-provider-spending-ndc/",
+        "version": "2018–2024, July 24 2026 release",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicaid_drug_state",
+      "file": "medicaid_drug_state.parquet",
+      "rows": 9976129,
+      "bytes": 102984695,
+      "sha256": "06dd223482ecaec5586035257847f1552d32727cd28bbbca987cb579793e29ca",
+      "source_release": {
+        "publisher": "CMS (Medicaid.gov) / FDA",
+        "url": "https://data.medicaid.gov/datasets?theme%5B0%5D=State%20Drug%20Utilization",
+        "version": "SDUD 2024 and 2025, both updated July 2026; FDA NDC Directory 2026-12-04",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicaid_enrollment",
+      "file": "medicaid_enrollment_counts.parquet",
+      "rows": 94,
+      "bytes": 1082,
+      "sha256": "5ba68318221f598325178ddb55724ce0e010a2d985eb7993d90dea4737cb2bdc",
+      "source_release": {
+        "publisher": "HHS",
+        "url": "https://opendata.hhs.gov/datasets/medicaid-provider-enrollment-segments/",
+        "version": "2018–2024, July 24 2026 release",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicaid_enrollment",
+      "file": "medicaid_enrollment.parquet",
+      "rows": 10465753,
+      "bytes": 30179389,
+      "sha256": "567bca3994757ff96da94200f1bd1a81cbe3b7e2aeff25b3405b154a8429375d",
+      "source_release": {
+        "publisher": "HHS",
+        "url": "https://opendata.hhs.gov/datasets/medicaid-provider-enrollment-segments/",
+        "version": "2018–2024, July 24 2026 release",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicaid_spending",
+      "file": "medicaid_spending.parquet",
+      "rows": 19184111,
+      "bytes": 140414342,
+      "sha256": "fe0b2965168e85a8d77681ddeaf25ab0929402e8847c76ecafa16d89487ad1e6",
+      "source_release": {
+        "publisher": "HHS",
+        "url": "https://opendata.hhs.gov/datasets/medicaid-provider-spending/",
+        "version": "2018–2024, February 9 2026 release",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicare_enrollment_county",
+      "file": "medicare_enrollment_county.parquet",
+      "rows": 45877,
+      "bytes": 635552,
+      "sha256": "62f36808376c08c3b0e09696c7a87f0c340a3b470a0174dac595274a9830f654",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/8c142282-f324-449e-8002-cd9ee6fadc95/Medicare%20Monthly%20Enrollment%20Data_August%202026.csv",
+        "version": "August 2026 (released 2026-11)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicare_enrollment_state",
+      "file": "medicare_enrollment_state.parquet",
+      "rows": 784,
+      "bytes": 31473,
+      "sha256": "12a127fcbe32e5b49fdbcd60b1d5ad842cfc2c57abca33a2322a0cf1ebb4483d",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/8c142282-f324-449e-8002-cd9ee6fadc95/Medicare%20Monthly%20Enrollment%20Data_August%202026.csv",
+        "version": "August 2026 (released 2026-11)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicare_provider",
+      "file": "medicare_provider.parquet",
+      "rows": 1296739,
+      "bytes": 55154285,
+      "sha256": "b84416cc6ec77895e2ff90a004c49ac5716ebdfdca08aa318b9a1a630f2e9e5a",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/7323ba02-52e7-4a86-b2ce-ad210c25d9aa/MUP_PHY_R26_P05_V10_D24_Prov.csv",
+        "version": "R26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicare_revocations",
+      "file": "medicare_revocations.parquet",
+      "rows": 8620,
+      "bytes": 298497,
+      "sha256": "47a0553a398b44b7c479a1ec616643a2c5c3b67dffadf897c3a1719d3e89050e",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/0ee8db18-c7de-4fd8-8401-31cd61f821b1/Revocation_Extract_2026.10.21.csv",
+        "version": "2026-10-21 extract",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "medicare_service",
+      "file": "medicare_service.parquet",
+      "rows": 9781673,
+      "bytes": 217470075,
+      "sha256": "04e0c7b07e1214d92f9f2658fc5997bee68f7ced8899cd1d4c6880008eb996e3",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/b5ebab5a-f490-418a-9bce-4b9f31419356/PHY_R26_P05_V10_D24_Prov_Svc.csv",
+        "version": "R26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nih_grants",
+      "file": "nih_grants.parquet",
+      "rows": 292397,
+      "bytes": 18398553,
+      "sha256": "53dcc784e95a35aee531f66c4f60752b66a4879c56f6ac237eeab1dcf7d6e6f4",
+      "source_release": {
+        "publisher": "National Institutes of Health; NPI link by Openpipe Health",
+        "url": "https://api.reporter.nih.gov/v2/projects/search",
+        "version": "API v2, fiscal years 2024-2026, downloaded 2026-12-05",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_affiliations",
+      "file": "npd_affiliations.parquet",
+      "rows": 481463,
+      "bytes": 2774749,
+      "sha256": "c7fa8d9c47036b1ba7d15a066eac570be7cb1d67d207ffc2c7d8d1c094a89eff",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_fhir_endpoints",
+      "file": "npd_fhir_endpoints.parquet",
+      "rows": 122570,
+      "bytes": 3939732,
+      "sha256": "5f445332fc0acd9f8f37169fb1b6776bd406e8b2e5e851afcac3d6cd993ef8fc",
+      "source_release": {
+        "publisher": "CMS and ASTP Lantern",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10 | CMS refresh: dac_ndf 2026-12-04 https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_fhir_links",
+      "file": "npd_fhir_links.parquet",
+      "rows": 199591,
+      "bytes": 1824891,
+      "sha256": "a746496e3f5c882ca6adb853849d57d007c89616872e2507048b4b8d1444874b",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10 | CMS refresh: dac_ndf 2026-12-04 https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_locations",
+      "file": "npd_locations.parquet",
+      "rows": 2685422,
+      "bytes": 117467169,
+      "sha256": "0c98f85497e6ee5e05dc813584c5728def600ef65099c98dfdc63ba0d89ab504",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_network_members",
+      "file": "npd_network_members.parquet",
+      "rows": 18629126,
+      "bytes": 45242965,
+      "sha256": "6fab3609397b9e649ea43598850ca9e58adf82eb099cb595e155c16d7c2ab4bb",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_organizations",
+      "file": "npd_organizations.parquet",
+      "rows": 2088890,
+      "bytes": 33891666,
+      "sha256": "d11d4ef3234b03a1a66d4f6459a7ec60faf3e8fc35323679da63a403caeb6954",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_plan_networks",
+      "file": "npd_plan_networks.parquet",
+      "rows": 7690,
+      "bytes": 54823,
+      "sha256": "6f4e3abd23ed98052776b0600ce4746bebd27fd79add14a8e9b46998851c46d0",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_plans",
+      "file": "npd_plans.parquet",
+      "rows": 7338,
+      "bytes": 263662,
+      "sha256": "1af5f02c16e3fd7f2fc3ca9a0a202d3e391f77ee7bd2518e6393a726b419f57d",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_practices",
+      "file": "npd_practices_counts.parquet",
+      "rows": 593505,
+      "bytes": 3472030,
+      "sha256": "39521636290099bf83c199309c53b7c231ec6d0b42a0d4d9bf88a5fa41554566",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_practices",
+      "file": "npd_practices.parquet",
+      "rows": 18669185,
+      "bytes": 380308816,
+      "sha256": "11a2501e3051467a697a72f3db8321868599dcb2ae76702a17ea0342419c0283",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_providers",
+      "file": "npd_providers.parquet",
+      "rows": 9581181,
+      "bytes": 185383030,
+      "sha256": "53e733a7af7ea14dc00bf061c353aa6f4a45f16ee8e652b06fe73454c7e8584c",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_service_locations",
+      "file": "npd_service_locations.parquet",
+      "rows": 500476,
+      "bytes": 12602062,
+      "sha256": "33b18e132d111d9b149097108b38e2aba3eac302ec5e2cf5b6c9412632d28760",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_service_networks",
+      "file": "npd_service_networks.parquet",
+      "rows": 1034070,
+      "bytes": 20967848,
+      "sha256": "6a3e163121c3095db46b5b2a67ec7e646d34b1d60b3ce2ebcb677234432bb2eb",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npd_services",
+      "file": "npd_services.parquet",
+      "rows": 552502,
+      "bytes": 12835535,
+      "sha256": "bace345298b0e519198f81ac434be0069f17afe694428f5701bf74c8827fe6b1",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://directory.cms.gov/downloads",
+        "version": "National Provider Directory preview 2026-12-10",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "npi_registry",
+      "file": "npi_registry.parquet",
+      "rows": 9891116,
+      "bytes": 23807838,
+      "sha256": "256c44af779d2ce0a48a52642b8911604386ac4c69a3d0845d473a7f32eebc66",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+        "version": "November 2026 V2",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nppes_locations",
+      "file": "nppes_locations.parquet",
+      "rows": 1265332,
+      "bytes": 33816650,
+      "sha256": "b338957406dfca2c5eaf7e5585a05dd9b882911f1ff4756a8c2795fe15b77c61",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+        "version": "November 2026 V2",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nucc_taxonomy",
+      "file": "nucc_taxonomy.parquet",
+      "rows": 883,
+      "bytes": 110966,
+      "sha256": "35ba04e9ba9355187a525a7c264b11a1556faf7e6e1b8d4ee58cf1540d3c6bed",
+      "source_release": {
+        "publisher": "NUCC",
+        "url": "https://www.nucc.org/images/stories/CSV/nucc_taxonomy_261.csv",
+        "version": "NUCC taxonomy 26.1",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_home_chains",
+      "file": "nursing_home_chains.parquet",
+      "rows": 613,
+      "bytes": 38171,
+      "sha256": "2ff8eb24b7604d98cf3a3de9108c09212f88d41eb7f5aa902fc6b700abfa12ab",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-11/8e2096f7-e02e-493b-b206-4bb5fe918f85/Chain_Performance_20261209.csv",
+        "version": "2026-10 release (file dated 2026-11-11) | CMS refresh: risk_nh_chain_performance 2026-11-30 2026-12-09 https://data.cms.gov/sites/default/files/2026-11/8e2096f7-e02e-493b-b206-4bb5fe918f85/Chain_Performance_20261209.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_home_deficiencies",
+      "file": "nursing_home_deficiencies.parquet",
+      "rows": 418221,
+      "bytes": 1964569,
+      "sha256": "543d02b913ab9f2c04a1208597887ad25c2a2d23b4c784955e4ce13d563cb252",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/605fbe37c48be0436ffe91deb5749b69_1795025712/NH_HealthCitations_Nov2026.csv",
+        "version": "Nov 2026 (processed 2026-11-01)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_home_fire_deficiencies",
+      "file": "nursing_home_fire_deficiencies.parquet",
+      "rows": 200112,
+      "bytes": 958871,
+      "sha256": "7c4887b815af011570f4729485e57930584c7f9521a98d8c754d7125b2c51a7d",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/0001411ef4695994d165b35117cd14c3_1795025711/NH_FireSafetyCitations_Nov2026.csv",
+        "version": "Nov 2026 (processed 2026-11-01)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_home_inspections",
+      "file": "nursing_home_inspections.parquet",
+      "rows": 148967,
+      "bytes": 372083,
+      "sha256": "3f9087d64c5ea69ac626e7ae51f0edbd107ee00bff7ff3fd3e52ad82aba6a0c0",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/aaebfd54e949dcca32d38317ef20a416_1795025723/NH_SurveyDates_Nov2026.csv",
+        "version": "Nov 2026 (processed 2026-11-01)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_home_penalties",
+      "file": "nursing_home_penalties.parquet",
+      "rows": 14540,
+      "bytes": 154070,
+      "sha256": "457fffee73900a000194cd584d0e661582c8c6f6c2b44b9601b60019e19aec66",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/e071fabe5c22f8600fadb0e056f998b9_1795025715/NH_Penalties_Nov2026.csv",
+        "version": "Nov 2026 (processed 2026-11-01)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_home_staffing",
+      "file": "nursing_home_staffing.parquet",
+      "rows": 57810,
+      "bytes": 3790415,
+      "sha256": "f11e387306450b3496fa440f3173edfd42b3cbf635478fd836cb8f0b544bbe2a",
+      "source_release": {
+        "publisher": "CMS; quarterly roll-up by Openpipe Health",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/80764db3-e543-4584-8d8b-a0bba30e703b/PBJ_dailynursestaffing_CY2026Q2.csv",
+        "version": "CY2025 Q3 to CY2026 Q2 (nurse + non-nurse)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_home_survey_summary",
+      "file": "nursing_home_survey_summary.parquet",
+      "rows": 43914,
+      "bytes": 390122,
+      "sha256": "4d9f7b02fd819a6bd802124686f432c29dc97deda79f955a5ff1437b6c6651c8",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/1c5bfba52ebfccc415e23281b158cd86_1795025717/NH_SurveySummary_Nov2026.csv",
+        "version": "Nov 2026 (processed 2026-11-01)",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "nursing_homes",
+      "file": "nursing_homes.parquet",
+      "rows": 14681,
+      "bytes": 729403,
+      "sha256": "fbcb75b84d219b3ed17c3fbf599d3b8eef80e2d72aba014710e900edf25c3736",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/9922f04cf94ba3989edb593db05b27b8_1795025715/NH_ProviderInfo_Nov2026.csv",
+        "version": "Nov 2026 (processed 2026-11-01) | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "open_payments",
+      "file": "open_payments.parquet",
+      "rows": 4578218,
+      "bytes": 35402024,
+      "sha256": "18350bec3c4e4cdc961353d71abc6c58b21dffe44df4bceb4d82fe96b9570983",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://download.cms.gov/openpayments/PGYR2024_P01232026_01102026.zip",
+        "version": "PGYR2024 P01232026",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "optouts",
+      "file": "optouts.parquet",
+      "rows": 58749,
+      "bytes": 1627473,
+      "sha256": "564059692ef98707a2cbde3785d19a1f9b875c88c33584296399ab8d0fc7066e",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-12/896ed3c0-35f1-40b7-a331-5b0b95e4496d/Opt_Out_List_October2026_v2.csv",
+        "version": "October 2026 (last updated 2026-11-16) | CMS refresh: optouts 2026-10-31 2026-12-07 https://data.cms.gov/sites/default/files/2026-12/896ed3c0-35f1-40b7-a331-5b0b95e4496d/Opt_Out_List_October2026_v2.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "org_officials",
+      "file": "org_officials.parquet",
+      "rows": 1990237,
+      "bytes": 54619957,
+      "sha256": "ddc5140cdb2a88f4f732466b5e61d3e31da99648cff608ac44a18be95f98b445",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+        "version": "November 2026 V2",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "organization_aliases",
+      "file": "organization_aliases.parquet",
+      "rows": 866958,
+      "bytes": 11239835,
+      "sha256": "15497c9fc2fa59465f164d84c6940b1544fbfa5d35c7f1a7a6caaa38404dc8b4",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+        "version": "November 2026 V2",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "ownership_changes",
+      "file": "ownership_changes.parquet",
+      "rows": 6119,
+      "bytes": 543504,
+      "sha256": "1a373ff193bb41b309eb7c89fc9fdd2260f4f0ae255c9926e6d73f95c1e811d8",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/f94c78c7-c3b0-4935-bc54-a1f4126703c0/Hospital_CHOW_2026.09.29.csv",
+        "version": "2026-09-29 extract (Q3 2026), released 2026-10-19 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "partd_drug",
+      "file": "partd_drug_by_npi.parquet",
+      "rows": 28023892,
+      "bytes": 358213434,
+      "sha256": "7fe64ad7fa048d19e40f0acf4289765b7d985c062dae2826b05c4457dce24e03",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/0ae165f4-eb44-495d-8cac-67f4571b6b83/MUP_DPR_RY26_P04_V10_DY24_NPIBN.csv",
+        "version": "RY26 P04 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "partd_drug",
+      "file": "partd_drug_names.parquet",
+      "rows": 4878,
+      "bytes": 83863,
+      "sha256": "9e29e1dc5d0d9a8d9c80923720aeaa77de5e25b1a588f7582ecc3df198ffde57",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/0ae165f4-eb44-495d-8cac-67f4571b6b83/MUP_DPR_RY26_P04_V10_DY24_NPIBN.csv",
+        "version": "RY26 P04 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "partd_drug",
+      "file": "partd_drug.parquet",
+      "rows": 28023892,
+      "bytes": 380436893,
+      "sha256": "968947316c9eb6110ea582fcafb47851b2c4bf320ad2708284ec0f68e0a8e121",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/0ae165f4-eb44-495d-8cac-67f4571b6b83/MUP_DPR_RY26_P04_V10_DY24_NPIBN.csv",
+        "version": "RY26 P04 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "partd_provider",
+      "file": "partd_provider.parquet",
+      "rows": 1416883,
+      "bytes": 46329912,
+      "sha256": "0347dc0d64e0e7d05abcfd0221fca6020baffc09f0f3f697ef174e3ee7844106",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-08/373e45e5-33ec-452c-9302-a4bdbc203459/mup_dpr_ry26_p04_v20_dy24_npi.csv",
+        "version": "RY26 P04 V20",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "pending_enrollments",
+      "file": "pending_enrollments.parquet",
+      "rows": 10864,
+      "bytes": 200388,
+      "sha256": "1e7d326c93c31242dcfd80a3d961185c6ab1f4877890bc40b46279f1eee83656",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-12/b3c1b3b0-360e-4432-ae59-9ebe9713de38/PendingInitialLandTsPhysicians_20261210.csv",
+        "version": "file of 2026-12-03, released 2026-12-04 (applications pending 2026-11-22 to 2026-11-28) | CMS refresh: pending_non_physicians 2026-12-05 2026-12-11 https://data.cms.gov/sites/default/files/2026-12/0e1861d3-6ee5-49de-adc3-52bfe6ae18c3/PendingInitialLandTsNonPhysicians_20261210.csv; pending_physicians 2026-12-05 2026-12-11 https://data.cms.gov/sites/default/files/2026-12/b3c1b3b0-360e-4432-ae59-9ebe9713de38/PendingInitialLandTsPhysicians_20261210.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "practice_ehr",
+      "file": "practice_ehr.parquet",
+      "rows": 520408,
+      "bytes": 14407627,
+      "sha256": "5a4cf8ad64e14d85f3a9f315f112ce1ed32bab26347a0e9b339bae5b0ed063e6",
+      "source_release": {
+        "publisher": "ASTP/ONC Lantern",
+        "url": "https://lantern.healthit.gov/api/organizations/v1",
+        "version": "CHPL organization directory, daily | CMS refresh: dac_ndf 2026-12-04 https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "practice_labs",
+      "file": "practice_labs.parquet",
+      "rows": 6279,
+      "bytes": 61677,
+      "sha256": "8d35b8281ecf25e07402a1bde24652f1e59067745e10e80a9e842045ab50c0a6",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-clinical-laboratories",
+        "version": "Care Compare and CLIA 2026 | CMS refresh: dac_ndf 2026-12-04 https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "price_transparency_actions",
+      "file": "price_transparency_actions.parquet",
+      "rows": 13355,
+      "bytes": 301470,
+      "sha256": "9600a6bc1f029126406d64b503a89ecab818973dc3c1cb33e21724ce793b74e3",
+      "source_release": {
+        "publisher": "CMS; hospital CCN link by Openpipe Health",
+        "url": "https://data.cms.gov/sites/default/files/2026-08/4ebda06b-a455-4187-8fa1-78d491b5c833/Hospital_Price_Transparency_Enforcement_Activities_and_Outcomes_July_2026.csv",
+        "version": "July 2026, released 2026-08-14",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "procedure_volumes",
+      "file": "procedure_volumes.parquet",
+      "rows": 28154887,
+      "bytes": 121363988,
+      "sha256": "fabc1109861e1ec8eac00f922a14da18aa339d03b49d1d039e24db87b2e265e1",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service",
+        "version": "2022–2024, by provider and service",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "provider_changes",
+      "file": "provider_changes.parquet",
+      "rows": 46009,
+      "bytes": 410659,
+      "sha256": "617b08256e5c810506d20b277039c8c0066b45b1be0a0464811951a0c127881f",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_December_2026_V2.zip",
+        "version": "NPPES V2 November–December 2026",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "provider_endpoints",
+      "file": "provider_endpoints.parquet",
+      "rows": 594147,
+      "bytes": 17560180,
+      "sha256": "e6104cb1346ba0b868df7feebda85f5b4a82b12d87b166cf36237cb3a5237407",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+        "version": "November 2026 V2",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "provider_history",
+      "file": "provider_history.parquet",
+      "rows": 1884717,
+      "bytes": 28487776,
+      "sha256": "70998c417dde131d3cddcfe753e82eec756511fc0b593b9b252ab3e0101dbca2",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-08/373e45e5-33ec-452c-9302-a4bdbc203459/mup_dpr_ry26_p04_v20_dy24_npi.csv",
+        "version": "Medicare utilization 2024",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "provider_wrvus",
+      "file": "provider_wrvus.parquet",
+      "rows": 1207473,
+      "bytes": 22478397,
+      "sha256": "d0fd6dcbf7db2d8ada902b319a35a22f497153af3f67b315e9381d8761cf9b4e",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/b5ebab5a-f490-418a-9bce-4b9f31419356/PHY_R26_P05_V10_D24_Prov_Svc.csv",
+        "version": "volumes R26 P05 V10 (2024); work RVUs RVU24D (2024); ASC list October 2026",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "providers",
+      "file": "providers.parquet",
+      "rows": 9531103,
+      "bytes": 363637831,
+      "sha256": "c9c02694e24d13f3d885d8f4688d7ed99009e50b5ff43bc7ce41d0d0aeb25d4b",
+      "source_release": {
+        "publisher": "CMS / NUCC",
+        "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+        "version": "November 2026 V2, NUCC taxonomy 26.1",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "pubmed_coauthors",
+      "file": "pubmed_coauthors.parquet",
+      "rows": 17555,
+      "bytes": 83568,
+      "sha256": "385c7e1daf24f1f43d135ed76135ae751f7a4ec545c9cbf3b52c385557e38cf7",
+      "source_release": {
+        "publisher": "National Library of Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/",
+        "version": "2025, six journals, articles with abstracts",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "qpp_experience",
+      "file": "qpp_experience.parquet",
+      "rows": 503917,
+      "bytes": 11290582,
+      "sha256": "2587dd777f3e68a6aae22c49029f7453489b935506331f3d3a46f5a4f77c8277",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/b86ecc53-1a18-44cb-b09b-b4a409583751/puf_output_file_output.csv",
+        "version": "performance year 2024 (payment year 2026), released 2026-05-19",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "rollup_drug_state",
+      "file": "rollup_drug_state.parquet",
+      "rows": 113704,
+      "bytes": 2550442,
+      "sha256": "e4e29073e9432860ce144bddff9324c6e382188fd2c6dfa81608e7e6fa268204",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/3e80b44e-5a87-4414-959a-b6a7c8c18720/MUP_DPR_RY26_P04_V10_DY24_Geo.csv",
+        "version": "RY26 P04 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "rollup_hcpcs_state",
+      "file": "rollup_hcpcs_state.parquet",
+      "rows": 128881,
+      "bytes": 2027334,
+      "sha256": "44f5e1396e01e47e1fa37846088e14c3e0c644d57307d0dd84317f12eb533fac",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/b5ebab5a-f490-418a-9bce-4b9f31419356/PHY_R26_P05_V10_D24_Prov_Svc.csv",
+        "version": "R26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "rollup_medicaid_drug_state",
+      "file": "rollup_medicaid_drug_state.parquet",
+      "rows": 346210,
+      "bytes": 6124342,
+      "sha256": "7d40864b7ea74c15b85f1bc690cc3867c29039a24054b5cb3332029ca96343b6",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://data.medicaid.gov/datasets?theme%5B0%5D=State%20Drug%20Utilization",
+        "version": "SDUD 2024 and 2025, both updated July 2026",
+        "data_year": 2025
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "rollup_site_of_service",
+      "file": "rollup_site_of_service.parquet",
+      "rows": 127260,
+      "bytes": 1446742,
+      "sha256": "2806f9efa99a8c47799e3849c9b31b60d7e868808816dba1c58e24373aeae15f",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/b5ebab5a-f490-418a-9bce-4b9f31419356/PHY_R26_P05_V10_D24_Prov_Svc.csv",
+        "version": "volumes R26 P05 V10 (2024); ASC list October 2026; global periods RVU24D (2024)",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "rollup_specialty_state",
+      "file": "rollup_specialty_state.parquet",
+      "rows": 4976,
+      "bytes": 84694,
+      "sha256": "478c5b943ea0027fb6b4688e3cb55fc058f3d61794c07e6c3385eaa5748ffea7",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/7323ba02-52e7-4a86-b2ce-ad210c25d9aa/MUP_PHY_R26_P05_V10_D24_Prov.csv",
+        "version": "R26 P05 V10",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "rollup_wrvu_specialty",
+      "file": "rollup_wrvu_specialty.parquet",
+      "rows": 3160,
+      "bytes": 68988,
+      "sha256": "25f95cf2e04a6b4d0d064a9dcfb3d57870803cdd62c423a9d7ec69c5c79b0c03",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS)",
+        "url": "https://data.cms.gov/sites/default/files/2026-05/b5ebab5a-f490-418a-9bce-4b9f31419356/PHY_R26_P05_V10_D24_Prov_Svc.csv",
+        "version": "volumes R26 P05 V10 (2024); work RVUs RVU24D (2024)",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "signals",
+      "file": "signals.parquet",
+      "rows": 161801,
+      "bytes": 4396332,
+      "sha256": "5dc645865c74872407ad9959815a5c96adbd86e04ad93e47444652e5980d6858",
+      "source_release": {
+        "publisher": "Openpipe Health (derived from CMS and HHS OIG)",
+        "url": "https://data.cms.gov/",
+        "version": "pending enrollments 2026-12-04; ownership changes 2026-10-19; price transparency July 2026; readmissions FY 2026; QPP PY 2024; nursing home penalties 2026-11-01; OIG exclusions Nov 2026; Medicare revocations 2026-10-21; opt-outs 2026-11-16 | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv; optouts 2026-10-31 2026-12-07 https://data.cms.gov/sites/default/files/2026-12/896ed3c0-35f1-40b7-a331-5b0b95e4496d/Opt_Out_List_October2026_v2.csv; pending_non_physicians 2026-12-05 2026-12-11 https://data.cms.gov/sites/default/files/2026-12/0e1861d3-6ee5-49de-adc3-52bfe6ae18c3/PendingInitialLandTsNonPhysicians_20261210.csv; pending_physicians 2026-12-05 2026-12-11 https://data.cms.gov/sites/default/files/2026-12/b3c1b3b0-360e-4432-ae59-9ebe9713de38/PendingInitialLandTsPhysicians_20261210.csv; risk_leie retrieved 2026-12-21T22:26:30.321Z https://oig.hhs.gov/exclusions/downloadables/UPDATED.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "snf_financials",
+      "file": "snf_financials.parquet",
+      "rows": 70205,
+      "bytes": 6135857,
+      "sha256": "d2a7105802d4596008fa7aa6448bec4dcb833709887d9a3c6c238fe9717508cb",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/0f2b9acd-7ed2-4984-b0d7-6ec003493c1c/CostReportsnf_Final_24.csv",
+        "version": "FY2020 to FY2024 final files, modified 2026-10-05",
+        "data_year": 2024
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "surgery_centers",
+      "file": "surgery_centers.parquet",
+      "rows": 6665,
+      "bytes": 55000,
+      "sha256": "c8e3899c5a0bbfb04767477e2aeaf93841a8c1caaba8e0698681761db281914e",
+      "source_release": {
+        "publisher": "CMS",
+        "url": "https://data.cms.gov/sites/default/files/2026-10/d7e32873-6bf0-4719-9048-376972900d5c/POS_iQIES.DATA.Q3_2026.csv",
+        "version": "Q3 2026 (processed 2026-10-01) | CMS refresh: fac_hrsa_sites retrieved 2026-12-21T22:26:30.321Z https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv; fac_irf_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/9b13a003d88aca5f2c59cfe50308291a_1796076318/Inpatient_Rehabilitation_Facility-General_Information_Dec2026.csv; fac_ltch_general 2026-11-09 https://data.cms.gov/provider-data/sites/default/files/resources/b6524c8e602105a3b1a94b21f01cac91_1796076323/Long-Term_Care_Hospital-General_Information_Dec2026.csv",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "transaction_notices",
+      "file": "transaction_notices.parquet",
+      "rows": 394,
+      "bytes": 30289,
+      "sha256": "883665b9be60eafe94cd6c875c5520791ab4d4a02dff708c11a88bf53fa7b63f",
+      "source_release": {
+        "publisher": "CA OHCA, MA HPC and Oregon Health Authority",
+        "url": "https://www.oregon.gov/oha/HPA/HP/Pages/HCMO-transaction-notices-and-reviews.aspx",
+        "version": "Public state transaction review lists",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "trial_investigators",
+      "file": "trial_investigators.parquet",
+      "rows": 239175,
+      "bytes": 5468853,
+      "sha256": "cf9b2c8cd29f0b08d88bd579079c23f589d59c7ca3da39e90982622d7b0999ef",
+      "source_release": {
+        "publisher": "National Library of Medicine (NIH); NPI link by Openpipe Health",
+        "url": "https://clinicaltrials.gov/api/v2/studies",
+        "version": "API v2, downloaded 2026-12-05",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "trial_sites",
+      "file": "trial_sites.parquet",
+      "rows": 1370232,
+      "bytes": 14706817,
+      "sha256": "b831928d3855a3ff2e2a409fa1ad3deb99603750b8cebec37a19fb0696abe1b5",
+      "source_release": {
+        "publisher": "National Library of Medicine (NIH)",
+        "url": "https://clinicaltrials.gov/api/v2/studies",
+        "version": "API v2, downloaded 2026-12-05",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "trials",
+      "file": "trials.parquet",
+      "rows": 165307,
+      "bytes": 12231846,
+      "sha256": "f327bce0feb92812d1c273cdf0828d43a0c237a3508858dd55127104d20ba8ec",
+      "source_release": {
+        "publisher": "National Library of Medicine (NIH)",
+        "url": "https://clinicaltrials.gov/api/v2/studies",
+        "version": "API v2, downloaded 2026-12-05",
+        "data_year": 2026
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    },
+    {
+      "table": "zip_county_crosswalk",
+      "file": "zip_county_crosswalk.parquet",
+      "rows": 46960,
+      "bytes": 679707,
+      "sha256": "56b34505921e7950aed9fbec8dfa50ba483f5610ee59342366fed641e180ca54",
+      "source_release": {
+        "publisher": "US Census Bureau",
+        "url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt",
+        "version": "2020 Census relationship file",
+        "data_year": 2020
+      },
+      "data_version": "16c9769d6cc3730691df5bef618aa872a5720b706c82b672ee4dff0950af8088"
+    }
+  ]
+}

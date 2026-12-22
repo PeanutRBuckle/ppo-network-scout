@@ -1,0 +1,11 @@
+/.venv/
+/.rebuild-check/
+/uv-cache/
+/data/
+/__pycache__/
+/.env*
+/.DS_Store
+/dashboard.html
+/data-guide.html
+/dist/*
+!/dist/index.html
